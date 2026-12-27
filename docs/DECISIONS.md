@@ -1,4 +1,4 @@
-# StyleLoop — Architectural & Modeling Decisions
+# WeaveSignal — Architectural & Modeling Decisions
 
 Plain-English log of key decisions so they are easy to defend in technical interviews.
 
@@ -45,3 +45,4 @@ Plain-English log of key decisions so they are easy to defend in technical inter
 ## 11. Synthetic Fixture Runs Always Clearly Tagged
 - **Decision:** Until the Kaggle H&M notebooks run with real credentials, every model artifact and API response carries `data_source: "synthetic_demo"`, and the frontend displays a persistent Demo Mode banner.
 - **Why:** Strict honesty—never present synthetic numbers as real H&M performance. Note: Python 3.12 is used locally instead of 3.14 because ML packages (`lightgbm`, `onnxruntime`, `torch`) have reliable prebuilt wheels on 3.12.
+WeaveSignal reuses the existing project implementation and offline model exports. A separate project directory, SQLite database name and Git history keep the two projects independent.

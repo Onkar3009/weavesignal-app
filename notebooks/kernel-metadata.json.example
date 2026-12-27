@@ -1,6 +1,6 @@
 {
-  "id": "YOUR_KAGGLE_USERNAME/styleloop-01-data-prep",
-  "title": "StyleLoop 01 - H&M Data Prep & Sampling",
+  "id": "YOUR_KAGGLE_USERNAME/weavesignal-01-data-prep",
+  "title": "WeaveSignal 01 - H&M Data Prep & Sampling",
   "code_file": "01_data_prep.ipynb",
   "language": "python",
   "kernel_type": "notebook",

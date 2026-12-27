@@ -1,4 +1,4 @@
-"""StyleLoop FastAPI backend — PyTorch-free inference server (<= 512 MB RAM)."""
+"""WeaveSignal FastAPI backend — PyTorch-free inference server (<= 512 MB RAM)."""
 
 from __future__ import annotations
 
@@ -80,7 +80,7 @@ async def lifespan(app: FastAPI):
 
 settings = get_settings()
 app = FastAPI(
-    title="StyleLoop API",
+    title="WeaveSignal API",
     version="1.0.0",
     description="Fashion customer retention API: LightGBM churn, ONNX ResNet18 vision, hybrid recommendations, and Q-learning offer simulator.",
     lifespan=lifespan,

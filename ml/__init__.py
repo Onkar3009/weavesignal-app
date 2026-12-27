@@ -1,1 +1,1 @@
-"""StyleLoop ML, DL, Recommender, and RL training/inference packages."""
+"""WeaveSignal ML, DL, Recommender, and RL training/inference packages."""

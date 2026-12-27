@@ -1,4 +1,4 @@
-# StyleLoop RL Offer-Selection Simulator Assumptions
+# WeaveSignal RL Offer-Selection Simulator Assumptions
 # IMPORTANT: The H&M dataset contains NO offer, email, or discount history.
 # Every number below is an explicit, editable modeling assumption for simulation ONLY.
 

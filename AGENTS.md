@@ -1,4 +1,4 @@
-# StyleLoop Agent Working Rules
+# WeaveSignal Agent Working Rules
 
 Read `docs/PROJECT_SPEC.md` before making changes. It is the single source of truth.
 

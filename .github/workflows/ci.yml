@@ -1,4 +1,4 @@
-name: StyleLoop CI
+name: WeaveSignal CI
 
 on:
   push:

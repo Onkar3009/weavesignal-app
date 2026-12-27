@@ -47,7 +47,7 @@ export default function Layout({ children }: { children: ReactNode }) {
               S
             </div>
             <div>
-              <span className="font-serif text-xl font-bold tracking-tight">StyleLoop</span>
+              <span className="font-serif text-xl font-bold tracking-tight">WeaveSignal</span>
               <p className="text-[11px] uppercase tracking-widest text-[#6E6A61]">Retention Studio</p>
             </div>
           </div>

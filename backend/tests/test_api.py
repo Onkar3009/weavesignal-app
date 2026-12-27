@@ -13,7 +13,7 @@ from PIL import Image
 
 @pytest.fixture(scope="module")
 def client(tmp_path_factory):
-    db_file = tmp_path_factory.mktemp("db") / "test_styleloop.db"
+    db_file = tmp_path_factory.mktemp("db") / "test_weavesignal.db"
     os.environ["DATABASE_URL"] = f"sqlite:///{db_file.as_posix()}"
     os.environ["ALLOWED_ORIGIN"] = "http://localhost:5173"
     os.environ["DATA_MODE"] = "demo"

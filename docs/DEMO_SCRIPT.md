@@ -1,9 +1,9 @@
-# StyleLoop — 2.5-Minute Demo Video Script
+# WeaveSignal — 2.5-Minute Demo Video Script
 
 *(Update exact numeric callouts from `models/metrics_summary.json` after each Kaggle real-data run.)*
 
 ## 0:00 – 0:25 · Hook & Problem
-> "Online fashion stores lose repeat buyers quietly. Most dashboards stop at telling you *who* might leave. **StyleLoop** closes the full retention loop in one free, deployed web app: **who** is churning and why (ML), **what** items match their style (DL), and **which offer** is worth the margin (RL)."
+> "Online fashion stores lose repeat buyers quietly. Most dashboards stop at telling you *who* might leave. **WeaveSignal** closes the full retention loop in one free, deployed web app: **who** is churning and why (ML), **what** items match their style (DL), and **which offer** is worth the margin (RL)."
 
 ## 0:25 – 0:50 · Architecture & Free Constraints
 - Show the **Demo Mode** banner (honesty about synthetic vs H&M competition licensing).

@@ -1,8 +1,8 @@
-# StyleLoop
+# WeaveSignal
 
 An end-to-end **ML + DL + RL** fashion customer-retention platform built on a **$0 stack**.
 
-For each customer, StyleLoop answers three questions:
+For each customer, WeaveSignal answers three questions:
 1. **Are they likely to stop buying, and why?** (**ML** — LightGBM + `pred_contrib=True` plain-English explanations + revenue at risk)
 2. **What products should we show them?** (**DL** — ResNet18 fine-tuned → ONNX Runtime dual-output embeddings + hybrid recommender)
 3. **What offer is worth the margin?** (**RL** — 54-state, 4-action tabular Q-learning agent inside an explicit assumption-driven simulator)
@@ -14,9 +14,11 @@ For each customer, StyleLoop answers three questions:
 
 ---
 
+On Windows, double-click **Start-WeaveSignal.cmd** and open **http://127.0.0.1:8765**. The first run installs dependencies and builds the dashboard.
+
 ## Links & Deployment Status
 
-- **GitHub Repository:** https://github.com/Onkar3009/styleloop
+- **GitHub repository:** https://github.com/Onkar3009/weavesignal-app
 - **Live Frontend (Vercel):** *Pending one-time Vercel import (`frontend/` root, `VITE_API_URL`)*
 - **Live Backend (Render):** *Pending one-time Render Free Docker deploy (`render.yaml` ready)*
 - **Database (Neon):** *Pending one-time Neon Free PostgreSQL project (`DATABASE_URL`)*
@@ -146,8 +148,8 @@ py -3.12 -m venv .venv-train
 
 1. **Kaggle:** Verify phone number (for free GPU), accept rules at `h-and-m-personalized-fashion-recommendations/rules`, save API token to `~/.kaggle/kaggle.json`, then run/push `notebooks/01`–`05` and replace `models/` with the exported real artifacts (keep raw data/images out of Git).
 2. **Neon:** Create a free PostgreSQL project, put pooled `DATABASE_URL` in local `.env` and Render env vars, and run `python -m backend.app.seed` locally.
-3. **Render:** New Web Service → connect `Onkar3009/styleloop` → Docker (`render.yaml`) → Free instance → set `DATABASE_URL` and `ALLOWED_ORIGIN` → health check `/health`.
-4. **Vercel:** Import `Onkar3009/styleloop` → root `frontend` → Vite → set `VITE_API_URL` to Render URL → deploy (`vercel.json` handles SPA rewrites).
+3. **Render:** New Web Service → connect `Onkar3009/weavesignal-app` → Docker (`render.yaml`) → Free instance → set `DATABASE_URL` and `ALLOWED_ORIGIN` → health check `/health`.
+4. **Vercel:** Import `Onkar3009/weavesignal-app` → root `frontend` → Vite → set `VITE_API_URL` to Render URL → deploy (`vercel.json` handles SPA rewrites).
 
 ---
 
@@ -163,7 +165,8 @@ py -3.12 -m venv .venv-train
 
 ## Resume Bullets (Measured `synthetic_demo` Numbers Only)
 
-- Built **StyleLoop**, an end-to-end fashion customer-retention platform (LightGBM churn, ResNet18→ONNX vision, hybrid recommender, 54-state tabular Q-learning RL) served via a PyTorch-free FastAPI + Neon PostgreSQL + React/TypeScript/Recharts app designed for a $0 free-tier stack (274 MB measured runtime working set, ≤512 MB budget).
+- Built **WeaveSignal**, an end-to-end fashion customer-retention platform (LightGBM churn, ResNet18→ONNX vision, hybrid recommender, 54-state tabular Q-learning RL) served via a PyTorch-free FastAPI + Neon PostgreSQL + React/TypeScript/Recharts app designed for a $0 free-tier stack (274 MB measured runtime working set, ≤512 MB budget).
 - Implemented strict time-based churn snapshots with an automated future-leakage unit test, LightGBM `pred_contrib=True` plain-English explanations, and club/news ablation (`ROC-AUC 0.6129` vs `0.5000` majority baseline on synthetic fixtures; Kaggle H&M pipeline ready for 50k customers).
 - Fine-tuned dual-output ResNet18 (`product_code`-grouped split, zero variant leakage) exported to a 42.65 MB ONNX model (`max |Δ logits| = 1.88e-6` vs PyTorch) powering in-memory image classification and 512-d cosine-similarity search (`MAP@12 0.0643` vs `0.0186` 7-day popularity on synthetic fixtures).
 - Benchmarked a 54-state tabular Q-learning retention simulator against 5 baselines across 2,000 episodes × 5 seeds with ±50% lift sensitivity tests, honestly finding `Never Offer` outperforms Q-learning at nominal lifts (`0.06137` vs `0.05970`) while Q-learning leads by **+15.77%** at +50% lifts (`0.07224` vs `0.06240`).
+

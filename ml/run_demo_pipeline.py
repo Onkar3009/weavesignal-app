@@ -1,4 +1,4 @@
-"""One-command reproducible StyleLoop demo pipeline on clearly-labeled synthetic fixtures.
+"""One-command reproducible WeaveSignal demo pipeline on clearly-labeled synthetic fixtures.
 
 Generates synthetic fixtures (seed 42), trains and exports:
   1. Churn models (majority, recency-only, logreg, LightGBM full & no-status ablation)
@@ -26,7 +26,7 @@ from ml.vision.inference import VisionONNXService
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run StyleLoop synthetic demo training pipeline.")
+    parser = argparse.ArgumentParser(description="Run WeaveSignal synthetic demo training pipeline.")
     parser.add_argument("--fixtures-dir", default="tests/fixtures")
     parser.add_argument("--models-dir", default="models")
     parser.add_argument("--skip-vision-train", action="store_true", help="Reuse existing vision_model.onnx")

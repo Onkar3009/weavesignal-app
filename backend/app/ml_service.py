@@ -96,7 +96,7 @@ class MLService:
             row.append(v)
 
         x_mat = np.asarray([row], dtype=np.float64)
-        prob = float(np.clip(self.churn_booster.predict(x_mat)[0], 0.001, 0.999))
+        prob = float(np.clip(self.churn_booster.predict(x_mat, num_threads=1)[0], 0.001, 0.999))
         reasons = explain_predictions(self.churn_booster, x_mat, feat_names, extras=[extra], top_k=5)[0]
         tier = risk_tier(prob)
         avg_60 = float(raw_features.get("avg_60d_spend", 0.0))
@@ -152,3 +152,4 @@ class MLService:
             ],
             "note": "Simulated discounted expected value (revenue units) learned in a synthetic environment under ml/rl/assumptions.yaml.",
         }
+

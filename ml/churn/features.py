@@ -1,4 +1,4 @@
-"""Leakage-free feature engineering for StyleLoop churn snapshots.
+"""Leakage-free feature engineering for WeaveSignal churn snapshots.
 
 Definition:
 - Snapshot date T

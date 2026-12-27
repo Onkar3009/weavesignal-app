@@ -1,4 +1,4 @@
-"""Train, compare, ablate, calibrate, and export StyleLoop churn models."""
+"""Train, compare, ablate, calibrate, and export WeaveSignal churn models."""
 
 from __future__ import annotations
 

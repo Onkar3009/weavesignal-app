@@ -79,7 +79,7 @@ def explain_predictions(
     top_k: int = 4,
 ) -> list[list[dict[str, Any]]]:
     """Compute top-k plain-English reasons per row from LightGBM pred_contrib=True."""
-    contribs = booster.predict(x_matrix, pred_contrib=True)
+    contribs = booster.predict(x_matrix, pred_contrib=True, num_threads=1)
     # contribs shape: (n_rows, n_features + 1); last col is base value (bias)
     results: list[list[dict[str, Any]]] = []
     for row_idx in range(contribs.shape[0]):
@@ -111,3 +111,4 @@ def risk_tier(prob: float) -> str:
     if prob >= 0.35:
         return "medium"
     return "low"
+

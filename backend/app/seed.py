@@ -276,7 +276,7 @@ def seed_database(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Seed StyleLoop database from fixtures.")
+    parser = argparse.ArgumentParser(description="Seed WeaveSignal database from fixtures.")
     parser.add_argument("--reset", action="store_true")
     parser.add_argument("--max-customers", type=int, default=2000)
     args = parser.parse_args()

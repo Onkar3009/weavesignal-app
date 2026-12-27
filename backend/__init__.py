@@ -1,1 +1,1 @@
-"""StyleLoop FastAPI backend package."""
+"""WeaveSignal FastAPI backend package."""

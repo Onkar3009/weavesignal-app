@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: styleloop-api
+    name: weavesignal-api
     runtime: docker
     plan: free
     dockerfilePath: ./backend/Dockerfile

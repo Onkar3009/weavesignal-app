@@ -11,7 +11,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
-    database_url: str = "sqlite:///./styleloop_local.db"
+    database_url: str = "sqlite:///./weavesignal_local.db"
     allowed_origin: str = "http://localhost:5173"
     data_mode: str = "demo"  # "demo" | "hm_sample"
     models_dir: str = "models"

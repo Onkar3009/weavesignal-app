@@ -1,1 +1,1 @@
-"""StyleLoop backend application modules."""
+"""WeaveSignal backend application modules."""

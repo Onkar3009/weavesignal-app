@@ -1,4 +1,4 @@
-# StyleLoop: full project spec and build prompt
+# WeaveSignal: full project spec and build prompt
 
 You are the coding agent building this project with me. I am a 3rd year B.Tech IT student. Read this whole file before doing anything. It is the single source of truth.
 
@@ -17,7 +17,7 @@ You are the coding agent building this project with me. I am a 3rd year B.Tech I
 
 ## 1. What we are building
 
-**StyleLoop** helps an online fashion store keep its customers. For each customer it answers:
+**WeaveSignal** helps an online fashion store keep its customers. For each customer it answers:
 
 1. Are they likely to stop buying, and why? (**ML**)
 2. What products should we show them? (**DL**)
@@ -60,7 +60,7 @@ Do **not** use Hugging Face Docker/Gradio Spaces or Render's free Postgres (expi
 ## 4. Repository layout
 
 ```
-styleloop/
+weavesignal/
   AGENTS.md
   README.md
   docs/  PROJECT_SPEC.md  PROGRESS.md  DECISIONS.md

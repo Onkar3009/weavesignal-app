@@ -1,4 +1,4 @@
-"""Database ORM tables matching the StyleLoop spec."""
+"""Database ORM tables matching the WeaveSignal spec."""
 
 from __future__ import annotations
 
