@@ -16,12 +16,13 @@ For each customer, WeaveSignal answers three questions:
 
 On Windows, double-click **Start-WeaveSignal.cmd** and open **http://127.0.0.1:8765**. The first run installs dependencies and builds the dashboard.
 
-## Links & Deployment Status
+## Live demo
 
-- **GitHub repository:** https://github.com/Onkar3009/weavesignal-app
-- **Live Frontend (Vercel):** *Pending one-time Vercel import (`frontend/` root, `VITE_API_URL`)*
-- **Live Backend (Render):** *Pending one-time Render Free Docker deploy (`render.yaml` ready)*
-- **Database (Neon):** *Pending one-time Neon Free PostgreSQL project (`DATABASE_URL`)*
+Open [WeaveSignal on Render](https://weavesignal-app.onrender.com). The free service may take a minute to wake up. Render serves the dashboard and API together.
+
+## Project background
+
+The reference for the retail use case is [Fashion Retail Intelligence](https://github.com/basmalagamal/Fashion-Retail-Intelligence). WeaveSignal builds on the StyleLoop implementation. Explore the customer what-if analysis and campaign simulator to see how churn estimates, product matching and offer decisions fit together.
 
 ---
 
