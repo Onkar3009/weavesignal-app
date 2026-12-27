@@ -8,8 +8,8 @@
 @layer base {
   body {
     font-family: var(--font-sans);
-    background-color: #faf8f5;
-    color: #1c1b18;
+    background-color: #eff5f4;
+    color: #183a39;
   }
 }
 
@@ -19,7 +19,8 @@
 
 .card {
   background-color: #ffffff;
-  border: 1px solid #e8e2d8;
-  border-radius: 1rem;
+  border: 1px solid #c8dad6;
+  border-radius: 0.5rem;
+  border-top: 3px solid #32776e;
   box-shadow: 0 1px 2px rgba(28, 27, 24, 0.03);
 }
